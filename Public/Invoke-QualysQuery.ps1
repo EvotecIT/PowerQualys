@@ -3,7 +3,7 @@
     param(
         [Parameter(Mandatory)][string] $RelativeUri,
         [string] $Method = 'GET',
-        [System.Collections.IDictionary] $Body = [ordred] @{},
+        [System.Collections.IDictionary] $Body = [ordered] @{},
         [ValidateSet('list', 'edit', 'reset', 'custom')][string] $Action,
         [string] $MaximumRecords
     )
