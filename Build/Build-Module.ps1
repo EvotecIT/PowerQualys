@@ -1,4 +1,4 @@
-﻿Import-Module C:\Support\GitHub\PSPublishModule\PSPublishModule.psd1 -Force
+﻿#Import-Module C:\Support\GitHub\PSPublishModule\PSPublishModule.psd1 -Force
 
 Build-Module -ModuleName 'PowerQualys' {
     # Usual defaults as per standard module
