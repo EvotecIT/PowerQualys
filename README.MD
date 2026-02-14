@@ -3,7 +3,7 @@
 <p align="center">
   <!-- <a href="https://dev.azure.com/evotecpl/PowerQualys/_build/results?buildId=latest"><img src="https://img.shields.io/azure-devops/build/evotecpl/39c74615-8f34-4af0-a835-68dc33f9214f/14?label=Azure%20Pipelines&style=flat-square"></a> -->
   <a href="https://www.powershellgallery.com/packages/PowerQualys"><img src="https://img.shields.io/powershellgallery/v/PowerQualys.svg?style=flat-square"></a>
-  <a href="https://www.powershellgallery.com/packages/PowerQualys"><img src="https://img.shields.io/powershellgallery/vpre/PowerQualys.svg?label=powershell%20gallery%20preview&colorB=yellow&style=flat-square"></a>
+  <a href="https://www.powershellgallery.com/packages/PowerQualys"><img src="https://img.shields.io/powershellgallery/v/PowerQualys.svg?label=powershell%20gallery%20preview&colorB=yellow&style=flat-square&include_prereleases"></a>
   <a href="https://github.com/EvotecIT/PowerQualys"><img src="https://img.shields.io/github/license/EvotecIT/PowerQualys.svg?style=flat-square"></a>
 </p>
 
