@@ -8,7 +8,7 @@
     Description          = 'Helper module for Qualys'
     FunctionsToExport    = @('Connect-Qualys', 'Get-QualysData', 'Get-QualysGroup', 'Get-QualysHost', 'Get-QualysHostDetection', 'Get-QualysKB', 'Invoke-QualysQuery')
     GUID                 = '8c726ef2-6562-4325-a3c3-d26bec60b76c'
-    ModuleVersion        = '0.4.0'
+    ModuleVersion        = '0.5.0'
     PowerShellVersion    = '5.1'
     PrivateData          = @{
         PSData = @{
@@ -18,10 +18,6 @@
             Tags                       = @('Windows', 'Qualys')
         }
     }
-    RequiredModules      = @(@{
-            Guid          = 'ee272aa8-baaa-4edf-9f45-b6d6f7d844fe'
-            ModuleName    = 'PSSharedGoods'
-            ModuleVersion = '0.0.310'
-        }, 'Microsoft.PowerShell.Utility', 'Microsoft.PowerShell.Security')
+    RequiredModules      = @('Microsoft.PowerShell.Utility', 'Microsoft.PowerShell.Security')
     RootModule           = 'PowerQualys.psm1'
 }

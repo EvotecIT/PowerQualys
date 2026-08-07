@@ -26,7 +26,7 @@ Build-Module -ModuleName 'PowerQualys' {
     New-ConfigurationManifest @Manifest
 
     # Add standard module dependencies (directly, but can be used with loop as well)
-    New-ConfigurationModule -Type RequiredModule -Name 'PSSharedGoods' -Guid 'Auto' -Version 'Latest'
+   # New-ConfigurationModule -Type RequiredModule -Name 'PSSharedGoods' -Guid 'Auto' -Version 'Latest'
 
     New-ConfigurationModule -Type ExternalModule -Name @(
         'Microsoft.PowerShell.Utility'
